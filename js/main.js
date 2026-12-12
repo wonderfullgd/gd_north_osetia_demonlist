@@ -19,3 +19,12 @@ const router = VueRouter.createRouter({
 app.use(router);
 
 app.mount('#app');
+<div class="theme-customizer" style="display: flex; gap: 8px; align-items: center;">
+    <select id="themeSelect" onchange="applyCustomTheme(this.value)">
+        <option value="dark">Тёмная (Стандарт)</option>
+        <option value="alania">Осетия (Бело-красно-золотая)</option>
+        <option value="neon">Кибер-неон</option>
+    </select>
+    <input type="color" id="accentPicker" value="#ffaa00" onchange="setAccentColor(this.value)" title="Свой цвет акцента">
+</div>
+    
